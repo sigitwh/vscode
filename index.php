@@ -1,5 +1,7 @@
 <?php
 
+main();
+
 function database() {
     $host = "localhost";
     $user = "root";
@@ -9,5 +11,15 @@ function database() {
     return $conn;
 }
 
+function main() {
+    $sesi = $_SESSION["nama_user"];
+    if ($sesi=='') {
+        tampilkan_halaman_login();
+    }
+}
+
+fungsion tampilkan_halaman_login() {
+    echo "Ini halaman login";
+}
 
 ?>
