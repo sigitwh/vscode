@@ -2,6 +2,7 @@
 
 main();
 main();
+main();
 
 function database() {
     $host = "localhost";
